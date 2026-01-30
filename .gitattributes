@@ -51,9 +51,9 @@
 *.lws filter=lfs diff=lfs merge=lfs -text
 
 # Unity specific files
-*.unity filter=lfs diff=lfs merge=lfs -text
+# Note: *.unity and *.asset files are often text-based YAML files that should use normal Git merge
+# Only binary Unity packages are tracked with LFS
 *.unitypackage filter=lfs diff=lfs merge=lfs -text
-*.asset filter=lfs diff=lfs merge=lfs -text
 
 # Fonts
 *.ttf filter=lfs diff=lfs merge=lfs -text
