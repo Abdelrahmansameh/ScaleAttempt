@@ -704,6 +704,29 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 339336049}
   m_Mesh: {fileID: 3613567641014311022, guid: aa35326e084c5774b9fea1733afca70f, type: 3}
+--- !u!1 &345342315 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6483904064164000891, guid: ed44e953b0cebc340905f498915f086d, type: 3}
+  m_PrefabInstance: {fileID: 7393271233291335040}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &345342319
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 345342315}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2981ecd6286fe844dbbf8932557a4ea6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CarScaler
+  keyboardScalingKey: 101
+  gamepadScalingKey: 332
+  smallScale: 1
+  bigScale: 1.5
+  tweenTime: 0.25
+  ease: 9
 --- !u!1 &348911936
 GameObject:
   m_ObjectHideFlags: 0
@@ -5790,7 +5813,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6483904064164000891, guid: ed44e953b0cebc340905f498915f086d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 345342319}
   m_SourcePrefab: {fileID: 100100000, guid: ed44e953b0cebc340905f498915f086d, type: 3}
 --- !u!4 &7750852081676343296
 Transform:
