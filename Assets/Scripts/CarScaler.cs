@@ -14,6 +14,11 @@ public class CarScaler : MonoBehaviour
     bool isAlreadyBig;
     Tween scaleTween;
 
+    void Start()
+    {
+        transform.localScale = Vector3.one * smallScale;
+    }
+
     void Update()
     {
         if (Input.GetKeyDown(keyboardScalingKey) || Input.GetKeyDown(gamepadScalingKey))
